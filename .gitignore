@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+memory.json
+.env
+*.onnx
+*.onnx.json
